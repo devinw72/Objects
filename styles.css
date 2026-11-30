@@ -20,7 +20,10 @@ background-position: center;
     gap: 3rem;
     font-size: 25px;
     font-family:cursive;
-    border:3px solid #084B83
+    border:3px solid #084b;
+    color:blue;
+    text-shadow: 0 0 25px;
+    
 }
 .container {
     display: flex;
@@ -52,7 +55,7 @@ background-color:rgb(128, 206, 215);
 font-weight: bolder;
 }
 .cart-item{
-font-size: 23px;
+font-size: 25px;
 font-weight: 400;
 }
 h1{
@@ -60,7 +63,13 @@ font-size: 50px;
 }
 h2{
 font-size: 40px;
+color:blueviolet;
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+button{
+background-color:#FF8559;
 }
 .cart-container{
-
+color:#574AE2;
+text-shadow: 0 0 25px;
 }
