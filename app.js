@@ -38,8 +38,6 @@ function inject(item) {
     addItem(item);
   });
 }
-
-
 items.forEach(item => {
     inject(item);
 })
@@ -95,8 +93,8 @@ function addItem (item) {
   shoppingCart.push(item);
   displayCart();
 }
-function removeItem(index){
-  shoppingCart.splice(index,1);
+function removeItem(item){
+  shoppingCart.splice(item,1);
   displayCart();
 }
 displayProducts(items);
