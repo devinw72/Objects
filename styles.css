@@ -21,7 +21,6 @@ background-position: center;
     font-size: 25px;
     font-family:cursive;
     border:3px solid #084b;
-    color:blue;
     text-shadow: 0 0 25px;
     
 }
@@ -32,9 +31,6 @@ background-position: center;
     align-items: center;
     background-color:rgb(128, 206, 215);
    
-}
-.p {
-font: size 5px;
 }
 .img {
 width: 20rem; 
